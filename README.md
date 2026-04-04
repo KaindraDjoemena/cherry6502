@@ -2,6 +2,9 @@
 
 MOS 6502 CPU emulator in c++
 
+## Live Demo
+[![Apple 1 Emulator](apple1-cherry6502.png)](https://kaindradjoemena.github.io/Apple1-Cherry6502/)
+
 ## Status
 
 - Functional
